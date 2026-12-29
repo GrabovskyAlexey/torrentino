@@ -1,14 +1,26 @@
+# Gradle / Kotlin
 .gradle/
 .kotlin/
 build/
 out/
+!gradle/wrapper/gradle-wrapper.jar
+
+# IDE
 .idea/
 *.iml
+*.ipr
+*.iws
+.vscode/
+.fleet/
 
+# Frontend
 node_modules/
 dist/
 *.tsbuildinfo
+.vite/
+coverage/
 
+# Runtime data and secrets
 /data/
 *.mv.db
 *.trace.db
@@ -16,3 +28,12 @@ dist/
 .env
 .env.*
 !.env.example
+
+# Local tooling
+.claude/
+*.local
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
