@@ -1,0 +1,11 @@
+torrentino:
+  data-dir: ${TORRENTINO_DATA_DIR:./data}
+
+spring:
+  application:
+    name: torrentino
+  datasource:
+    url: jdbc:h2:file:${torrentino.data-dir}/torrentino
+  threads:
+    virtual:
+      enabled: true
