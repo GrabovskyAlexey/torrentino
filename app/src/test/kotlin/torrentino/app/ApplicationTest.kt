@@ -7,7 +7,9 @@ import org.springframework.boot.test.context.SpringBootTest
 import org.springframework.jdbc.core.simple.JdbcClient
 import torrentino.core.plugin.PluginRegistry
 
-@SpringBootTest(properties = ["spring.datasource.url=jdbc:h2:mem:torrentino-test"])
+@SpringBootTest(
+    properties = ["spring.datasource.url=jdbc:h2:mem:torrentino-test", "torrentino.data-dir=build/test-data"],
+)
 class ApplicationTest {
     @Autowired
     private lateinit var plugins: PluginRegistry
